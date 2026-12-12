@@ -217,7 +217,6 @@
   <url><loc>https://festam.app/de-de/feste-in-baabe/silvester-feuerwerk-am-hauptstrand/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-baabe/lampionumzug-und-tanz-in-den-mai/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-baabe/reusenfest/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-baabe/garten-und-genuss-fest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-baabe/heidebergfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-baabe/bollwerkfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-baabe/</loc></url>
@@ -370,6 +369,8 @@
   <url><loc>https://festam.app/de-de/feste-in-bad-gandersheim/weihnachtsmarkt-in-harriehausen/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-griesbach-im-rottal/christkindlmarkt-bad-griesbach/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-griesbach-im-rottal/thermenzauber/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-bad-griesbach-im-rottal/waldwintermarkt-bad-griesbach/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-bad-griesbach-im-rottal/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-groenenbach/sterntalermarkt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-groenenbach/zeller-dorfweihnacht/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-groenenbach/weiberfasching/</loc></url>
@@ -690,7 +691,7 @@
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/bad-wildunger-kram-und-viehmarkt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/folk-im-park/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/blues-im-park/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/bad-wildunger-sommer-festtage-mit-lichterfest/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/bad-wildunger-lichterfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/sambafestival-im-kurpark/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/direktvermarktermesse/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-bad-wildungen/</loc></url>
@@ -1349,7 +1350,6 @@
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/maremusikfestival/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/coast-in-concert/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/duhner-wattrennen/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-cuxhaven/deichbrand-festival/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/duhner-kuenstler-promenadenfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/sommerabend-am-meer/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-cuxhaven/</loc></url>
@@ -2818,8 +2818,7 @@
   <url><loc>https://festam.app/de-de/feste-in-koblenz/gauklerfestung-koblenz/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-koblenz/rhein-in-flammen-koblenz/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-kochel-am-see/kochler-adventsmarkt/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-kochel-am-see/seefest-der-freiwilligen-feuerwehr-kochel-am-see/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-kochel-am-see/grosses-seefest-des-trachtenvereins-kochel/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-kochel-am-see/kochler-heimattag-mit-seefest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-kochel-am-see/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-konstanz/konstanzer-weinfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-konstanz/flohmarkt-des-treffpunkt-petershausen/</loc></url>
@@ -3029,8 +3028,8 @@
   <url><loc>https://festam.app/de-de/feste-in-langeoog/langeooger-osterfeuer/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-langeoog/maibaumaufstellen/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-langeoog/tag-der-seenotretter/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-langeoog/langeooger-inselzauber/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-langeoog/drachenzauber-langeoog/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-langeoog/langeooger-inselzauber/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-langeoog/langeooger-entenrennen/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-langeoog/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-lauchheim/stadtfeiertag-lauchheim/</loc></url>
@@ -3868,7 +3867,6 @@
   <url><loc>https://festam.app/de-de/feste-in-oberammergau/oberammergauer-christkindlmarkt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-oberammergau/weihnachtlicher-handwerkermarkt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-oberammergau/sternrundgang/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-oberammergau/brezenangeln/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-oberammergau/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-oberaudorf/oberaudorfer-christkindlmarkt-fuer-jung-und-alt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-oberaudorf/oberaudorfer-vorsilvester/</loc></url>
@@ -4305,7 +4303,6 @@
   <url><loc>https://festam.app/de-de/feste-in-reit-im-winkl/silvesterparty-im-ortszentrum/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-reit-im-winkl/fasching-in-reit-im-winkl/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-reit-im-winkl/strassenfest/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-reit-im-winkl/almabtrieb-reit-im-winkl/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-reit-im-winkl/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-remagen/troedel-und-antikmarkt/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-remagen/st-martinszug-in-bandorf/</loc></url>
@@ -4558,7 +4555,7 @@
   <url><loc>https://festam.app/de-de/feste-in-scharbeutz/ostersee/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-scharbeutz/anbaden-scharbeutz/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-scharbeutz/scharbeutzer-schuetzenfest/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-scharbeutz/scharbeutzer-strassenkunst-festival/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-scharbeutz/meerkunstfestival/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-scharbeutz/scharbeutzer-weinfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-scharbeutz/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-schechingen/weinbesen/</loc></url>
@@ -5296,8 +5293,8 @@
   <url><loc>https://festam.app/de-de/feste-in-wangerland/silvesterparty-im-kursaal/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerland/wangerlaender-deichleuchten/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerland/hooksieler-heringstage/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-wangerland/hooksieler-renntage/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerland/friesenfestival/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-wangerland/hooksieler-renntage/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerland/fcn-hafenfest-hooksiel/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerland/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wangerooge/weihnachtsbasar-wangerooge/</loc></url>
@@ -5555,7 +5552,7 @@
   <url><loc>https://festam.app/de-de/feste-in-wittmund/hafenfete-carolinensiel/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wittmund/buergermarkt-wittmund/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wittmund/strassenfest-carolinensiel/</loc></url>
-  <url><loc>https://festam.app/de-de/feste-in-wittmund/wattensail/</loc></url>
+  <url><loc>https://festam.app/de-de/feste-in-wittmund/clinsieler-hafenfest/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wittmund/drehorgelfestival-wittmund/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wittmund/</loc></url>
   <url><loc>https://festam.app/de-de/feste-in-wittstock-dosse/herbstfeuerwerk/</loc></url>
