@@ -11,7 +11,6 @@
   <url><loc>https://festam.app/en-de/festivals-in-aachen/weihnachtsmarkt-kornelimuenster/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/wein-im-park-bad-muenster-am-stein/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/bad-kreuznacher-jahrmarkt/</loc></url>
-  <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/bad-kreuznacher-fischerstechen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/bauernmarkt/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/fedifest-im-forsthaus-spreitel/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/oktoberfest-mit-live-musik-im-oktoberfestzelt/</loc></url>
@@ -23,8 +22,9 @@
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/kreiznacher-narrefahrt/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/fruehlingsfest/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/weinfruehling-auf-der-roseninsel/</loc></url>
-  <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/bad-kreuznach-tanzt/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/weinfest-auf-dem-eiermarkt/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/bad-kreuznacher-fischerstechen/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/ritterfestspiele-ebernburg/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-bad-kreuznach/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-baden-baden/flohmarkt-im-kurgarten/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-baden-baden/kurpark-meeting/</loc></url>
@@ -283,6 +283,7 @@
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/hornschlittenrennen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/audi-fis-ski-weltcup-garmisch-partenkirchen-herren/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/audi-fis-ski-weltcup-garmisch-partenkirchen-damen/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/rab-gapa-trail/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/antonifest/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/zugspitz-ultra-trail-by-utmb/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-garmisch-partenkirchen/garmischer-festwoche/</loc></url>
@@ -545,6 +546,7 @@
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/oberstdorfer-eiszeit/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/internationales-kaesefestival/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/deutsche-meisterschaften-nordische-kombination/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/deutsche-meisterschaften-skilanglauf-vereinsstaffel-and-langstrecke/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/eko-experimentelle-kunst-oberstdorf/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/fotogipfel-oberstdorf/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-oberstdorf/oberstdorfer-musiksommer/</loc></url>
@@ -593,6 +595,7 @@
   <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/taubertal-festival/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/rothenburger-weindorf/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/reichsstadt-festtage/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/le-chajim-die-rothenburger-woche-juedischer-kultur/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/rothenburger-maerchenzauber/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-rothenburg-ob-der-tauber/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-ruhpolding/grosses-ruhpoldinger-dorffest/</loc></url>
@@ -698,11 +701,15 @@
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-weihnachtsmarkt/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/lichterzauber-schierke-mit-klippengluehen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-wintermarkt/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-wernigerode/schierker-wintersportwochen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/harzgravel/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/kunsthandwerkermarkt/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/die-walpurgis-in-schierke/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-line-dance-treffen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/internationales-johannes-brahms-chorfestival-und-wettbewerb/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-rathausfest/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/neustadter-weintage/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-rathausrallye/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-schlossfestspiele/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/wernigeroeder-bierfest/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wernigerode/</loc></url>
@@ -731,6 +738,7 @@
   <url><loc>https://festam.app/en-de/festivals-in-winterberg/karnevalsumzug-in-zueschen/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-winterberg/fil-junioren-weltmeisterschaften-im-rennrodeln/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-winterberg/fis-snowboard-weltcup-winterberg/</loc></url>
+  <url><loc>https://festam.app/en-de/festivals-in-winterberg/3rides-gravel-winterberg/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-winterberg/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wuerzburg/hofgartenweinfest-an-der-residenz/</loc></url>
   <url><loc>https://festam.app/en-de/festivals-in-wuerzburg/wein-am-stein/</loc></url>
